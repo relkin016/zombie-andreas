@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://relkin016.github.io/zombie-andreas/sitemap.xml
